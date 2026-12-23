@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="200" viewBox="0 0 720 200" role="img" aria-labelledby="title">
+<title id="title">MedicalOS</title><rect width="720" height="200" rx="25" fill="#f7f6f2"/>
+<g fill="none" stroke="#171b18" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+<path d="M52 116C24 85 66 56 107 80 C136 94 161 104 194 115 C227 127 246 94 225 73 C200 48 173 74 146 100 C115 130 81 149 52 116Z"/>
+</g><circle cx="168" cy="80" r="9" fill="#00644f" stroke="#f7f6f2" stroke-width="3"/>
+<text x="268" y="126" font-family="Arial,Helvetica,sans-serif" font-size="68" font-weight="500" fill="#171b18" letter-spacing="-2">MedicalOS</text>
+</svg>
