@@ -1,0 +1,12 @@
+{
+  "keys": [
+    {
+      "kty": "RSA",
+      "kid": "medicalos-pf-sbx-02af4ff47b5049bb9c12f9ad9f9ef5f0",
+      "use": "sig",
+      "alg": "RS384",
+      "n": "tOxWwmvUnYHKjz1oDLLfcYAPNSWmS-VJQuetJ9sWjFRPYaRpPgsKoINHark2zVCqdafucqBXUG-Ums6TdGNQd0cWmJ5EVhn0zUMjgg7QReeVgR2gyzF1ola84QUo4-tsLbzr9W163hOl2ugRxbnUqtnaR6NBW3sFVtOJQifjvms-H6iXv_mIYlNomn7EyiiqKTlGHsj9AUnSb1DQpv4zlHR-YbVr1AoDcLt2ax_gyGJN0dBmfVxmescMNYdu22Oexxk7ZtZIMSl9K8HyHBCxjjpfNDIpKB2BneVEW29Tfg8CXjO0EYyvsdYuD5XNAy8iE4C_TAAk75n-of5gZ9QGO4cZA0wgBm0SD6oWtmExVtuwREiTmEvZUwAkXbfeoekY5jBNe1lA1vD7Wjr-DdsbL9EIDKAq8gq86DGDNU5fowcxphpUWsCeCjMmgm3spRKHNJf_1G3V1bI9eFDbN5tN2pC6D6jif4pqehRjyurrSMvAk2XZQBYF4eGbQJI3OnWP",
+      "e": "AQAB"
+    }
+  ]
+}
